@@ -16,3 +16,7 @@ These principles apply where people and machines make decisions together. State 
 ## Apply the principles
 
 [RFC 0002 · Model card release review](rfcs/0002-model-card-release-review.md) applies these principles to model releases. [Open an issue](https://github.com/dramdass/model-release-review/issues/new) to challenge a requirement or propose a change.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
